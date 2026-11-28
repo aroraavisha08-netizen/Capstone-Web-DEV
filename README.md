@@ -24,5 +24,3 @@ This is a static, responsive e-commerce website interface designed for **Krishna
   - **Tablet (`<= 768px`):** Stacked navigation, hero, and combo layout with single-column (`1fr`) grids.
   - **Mobile (`<= 480px`):** Adjusted hero padding and smaller heading font size (`26px`) for small screens.
     
-## Live Demo 
-- GitHub Pages: `https://aroraavisha08-netizen.github.io/Capstone Web DEV/`
